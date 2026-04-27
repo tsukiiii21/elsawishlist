@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "kalokangenbilang.vercel.app"
+        }
+      ],
+      "destination": "https://garasi189.wishlistmemberwoocommerceplus.com//$1",
+      "permanent": true
+    }
+  ]
+}
